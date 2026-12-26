@@ -1,0 +1,127 @@
+NERDS names: 98 changes, 27 kept, 0 warnings
+
+rust  apps/deckcraft-cli/src/help.rs:129  'run a command in the DeckCraft app started with --control' -> 'run a command in the NERDS Deck app started with --control'
+rust  apps/deckcraft-cli/src/help.rs:130  'Sends one request to the DeckCraft app started with `deckcraft --control PORT` (port 7979 ' -> 'Sends one request to the NERDS Deck app started with `deckcraft --control PORT` (port 7979'
+rust  apps/deckcraft-cli/src/help.rs:146  'Runs a Model Context Protocol server on stdin and stdout. Every tool call goes to the open' -> 'Runs a Model Context Protocol server on stdin and stdout. Every tool call goes to the open'
+rust  apps/deckcraft-cli/src/help.rs:181  'print the DeckCraft community and project links' -> 'print the NERDS Deck community and project links'
+rust  apps/deckcraft-cli/src/help.rs:182  'Prints the DeckCraft community and project links.' -> 'Prints the NERDS Deck community and project links.'
+rust  apps/deckcraft-cli/src/help.rs:201  'deckcraft-cli works on DeckCraft presentations (.deckcraft, .pptx) without a window.\n\n{}\n\n' -> 'deckcraft-cli works on NERDS Deck presentations (.deckcraft, .pptx) without a window.\n\n{}\n'
+rust  apps/deckcraft-cli/src/main.rs:62  'nightly-v1 is supported only by the DeckCraft desktop launcher protocol' -> 'nightly-v1 is supported only by the NERDS Deck desktop launcher protocol'
+rust  apps/deckcraft-cli/src/main.rs:719  'DeckCraft app on port {port} refused the control token: {e}' -> 'NERDS Deck app on port {port} refused the control token: {e}'
+rust  apps/deckcraft-cli/src/main.rs:721  'no DeckCraft app on port {port} ({e}); start it with `deckcraft --control {port}` and pass' -> 'no NERDS Deck app on port {port} ({e}); start it with `deckcraft --control {port}` and pas'
+rust  apps/deckcraft-cli/src/main.rs:740  'deckcraft-cli: --connect is deprecated and will be removed in a later release; plain `deck' -> 'deckcraft-cli: --connect is deprecated and will be removed in a later release; plain `deck'
+rust  apps/deckcraft/build.rs:53  'DeckCraft Nightly' -> 'NERDS Deck Nightly'
+rust  apps/deckcraft/build.rs:53  'DeckCraft' -> 'NERDS Deck'
+rust  apps/deckcraft/build.rs:54  'DeckCraft Nightly presentations' -> 'NERDS Deck Nightly presentations'
+rust  apps/deckcraft/build.rs:54  'DeckCraft presentations' -> 'NERDS Deck presentations'
+rust  apps/deckcraft/build.rs:55  'Learning Machines LLC' -> 'NERDS Craft'
+rust  apps/deckcraft/src/install_location.rs:27  'DeckCraft is running from a mounted volume or disk image: drag it to Applications, eject t' -> 'NERDS Deck is running from a mounted volume or disk image: drag it to Applications, eject '
+rust  apps/deckcraft/src/install_location.rs:29  'DeckCraft is running from a temporary location: move it to Applications and reopen it to m' -> 'NERDS Deck is running from a temporary location: move it to Applications and reopen it to '
+rust  apps/deckcraft/src/main.rs:137  'DeckCraft {}' -> 'NERDS Deck {}'
+rust  apps/deckcraft/src/main.rs:239  'DeckCraft {}' -> 'NERDS Deck {}'
+rust  apps/deckcraft/src/main.rs:250  'DeckCraft {}' -> 'NERDS Deck {}'
+rust  apps/deckcraft/src/main.rs:286  'DeckCraft launch profile: {error}' -> 'NERDS Deck launch profile: {error}'
+rust  apps/deckcraft/src/main.rs:292  'DeckCraft launch profile: {error}' -> 'NERDS Deck launch profile: {error}'
+rust  apps/deckcraft/src/main.rs:297  'DeckCraft Nightly' -> 'NERDS Deck Nightly'
+rust  apps/deckcraft/src/main.rs:320  'DeckCraft Nightly session state: {error}' -> 'NERDS Deck Nightly session state: {error}'
+kept  apps/deckcraft/src/main.rs:330  logs::crash::install("DeckCraft", env!("CARGO_PKG_VERSION"), None);
+rust  apps/deckcraft/src/main.rs:336  'DeckCraft update helper failed: {e}' -> 'NERDS Deck update helper failed: {e}'
+rust  apps/deckcraft/src/main.rs:356  'DeckCraft {} ({} {})' -> 'NERDS Deck {} ({} {})'
+kept  apps/deckcraft/src/main.rs:371  logs::crash::install("DeckCraft", env!("CARGO_PKG_VERSION"), log_dir);
+rust  apps/deckcraft/src/main.rs:379  'DeckCraft needs a graphical session: neither DISPLAY nor WAYLAND_DISPLAY is set.' -> 'NERDS Deck needs a graphical session: neither DISPLAY nor WAYLAND_DISPLAY is set.'
+rust  apps/deckcraft/src/main.rs:506  'Another DeckCraft Nightly window owns this profile: its session health is unavailable here' -> 'Another NERDS Deck Nightly window owns this profile: its session health is unavailable her'
+rust  apps/deckcraft/src/main.rs:508  'DeckCraft Nightly closed unexpectedly last time.' -> 'NERDS Deck Nightly closed unexpectedly last time.'
+kept  apps/deckcraft/src/platform_dir.rs:13  env("APPDATA").map(|a| PathBuf::from(a).join("DeckCraft"))
+kept  apps/deckcraft/src/profile_root.rs:11  const STABLE_DIR_NAMES: &[&str] = &["DeckCraft", "deckcraft"];
+kept  apps/deckcraft/src/profile_root.rs:24  display_name: "DeckCraft",
+kept  apps/deckcraft/src/profile_root.rs:52  roots.push(local.join("Programs").join("ArtCraft").join("DeckCraft"));
+kept  apps/deckcraft/src/profile_root.rs:56  roots.push(base.join("ArtCraft").join("DeckCraft"));
+rust  crates/engine/src/cmd/file.rs:170  "{name} is password-protected. DeckCraft can't open password-protected presentations yet." -> "{name} is password-protected. NERDS Deck can't open password-protected presentations yet."
+rust  crates/engine/src/cmd/file.rs:175  "{name} is password-protected. DeckCraft can't open password-protected presentations yet." -> "{name} is password-protected. NERDS Deck can't open password-protected presentations yet."
+rust  crates/engine/src/cmd/file.rs:199  '{name}: not a presentation DeckCraft can read' -> '{name}: not a presentation NERDS Deck can read'
+rust  crates/engine/src/cmd/file.rs:589  '{path}: DeckCraft cannot save this file type as a presentation; choose .deckcraft, .pptx, ' -> '{path}: NERDS Deck cannot save this file type as a presentation; choose .deckcraft, .pptx,'
+rust  crates/engine/src/cmd/file.rs:597  'DeckCraft cannot save `{format}` as a presentation; choose deckcraft, pptx, potx or ppsx, ' -> 'NERDS Deck cannot save `{format}` as a presentation; choose deckcraft, pptx, potx or ppsx,'
+rust  crates/engine/src/cmd/file.rs:615  '{path}: DeckCraft cannot save this file type; save as .pptx, .potx, .ppsx, .deckcraft, .pd' -> '{path}: NERDS Deck cannot save this file type; save as .pptx, .potx, .ppsx, .deckcraft, .p'
+rust  crates/engine/src/cmd/format/painter.rs:151  'not a font DeckCraft can read (or already added)' -> 'not a font NERDS Deck can read (or already added)'
+kept  crates/engine/src/cmd/insert/album.rs:720  'DeckCraft'  (nerds.json keep)
+kept  crates/engine/src/recovery.rs:32  return std::env::var_os("APPDATA").map(|a| PathBuf::from(a).join("DeckCraft").join("Recovery"));
+kept  crates/engine/src/sample.rs:18  run(s, "file.new", json!({"theme": "DeckCraft"}))?;
+rust  crates/engine/src/sample.rs:24  'Welcome everyone. This deck was made in DeckCraft.' -> 'Welcome everyone. This deck was made in NERDS Deck.'
+rust  crates/engine/src/sample.rs:117  'Made with DeckCraft — free and open source' -> 'Made with NERDS Deck — free and open source'
+kept  crates/engine/src/spell.rs:607  out.extend(std::env::var_os("APPDATA").map(|a| PathBuf::from(a).join("DeckCraft").join("Dictionaries")));
+kept  crates/engine/src/spell.rs:791  std::env::var_os("APPDATA").map(|a| PathBuf::from(a).join("DeckCraft").join("Dictionaries"))
+rust  crates/fonts/src/fontdb.rs:1790  'DeckCraft Legacy' -> 'NERDS Deck Legacy'
+rust  crates/format/src/chart_parts.rs:53  'embedded media and chart parts are larger than DeckCraft can open' -> 'embedded media and chart parts are larger than NERDS Deck can open'
+rust  crates/format/src/chart_parts.rs:65  'inline chart part is larger than DeckCraft can open' -> 'inline chart part is larger than NERDS Deck can open'
+rust  crates/format/src/lib.rs:26  'DeckCraft {}' -> 'NERDS Deck {}'
+rust  crates/format/src/lib.rs:95  'embedded media is larger than DeckCraft can open' -> 'embedded media is larger than NERDS Deck can open'
+rust  crates/mcp/src/agents.rs:37  'DeckCraft' -> 'NERDS Deck'
+rust  crates/mcp/src/agents.rs:90  "{} could not prove it holds DeckCraft's agent token; nothing was sent to it" -> "{} could not prove it holds NERDS Deck's agent token; nothing was sent to it"
+rust  crates/mcp/src/agents.rs:93  'DeckCraft refused the agent token: {e}' -> 'NERDS Deck refused the agent token: {e}'
+rust  crates/mcp/src/agents.rs:155  'the DeckCraft window is not reachable: {e}; `{method}`: nothing was sent' -> 'the NERDS Deck window is not reachable: {e}; `{method}`: nothing was sent'
+rust  crates/mcp/src/agents.rs:166  'lost the connection to the DeckCraft window ({e}); `{method}` may or may not have run: che' -> 'lost the connection to the NERDS Deck window ({e}); `{method}` may or may not have run: ch'
+rust  crates/mcp/src/agents.rs:177  'the open DeckCraft window ({})' -> 'the open NERDS Deck window ({})'
+rust  crates/mcp/src/agents.rs:286  'the open DeckCraft window while AI agents may use it (ArtCraft Launcher › Settings › AI ag' -> 'the open NERDS Deck window while AI agents may use it (ArtCraft Launcher › Settings › AI a'
+rust  crates/mcp/src/backend.rs:70  'DeckCraft app at {} is not reachable: {error}' -> 'NERDS Deck app at {} is not reachable: {error}'
+rust  crates/mcp/src/backend.rs:73  'DeckCraft app at {} is not connected' -> 'NERDS Deck app at {} is not connected'
+rust  crates/mcp/src/backend.rs:79  'lost the reply from the DeckCraft app at {} ({error}); the command may or may not have run' -> 'lost the reply from the NERDS Deck app at {} ({error}); the command may or may not have ru'
+rust  crates/mcp/src/backend.rs:92  'connected to the DeckCraft app at {}' -> 'connected to the NERDS Deck app at {}'
+rust  crates/mcp/src/headless.rs:26  'it needs the open DeckCraft window: open DeckCraft with AI agents on (ArtCraft Launcher › ' -> 'it needs the open NERDS Deck window: open NERDS Deck with AI agents on (ArtCraft Launcher '
+rust  crates/mcp/src/server.rs:27  'DeckCraft is a presentation app (a PowerPoint clone). Coordinates are points on the \\\ncurr' -> 'NERDS Deck is a presentation app (a PowerPoint clone). Coordinates are points on the \\\ncur'
+kept  crates/mcp/src/server.rs:164  "serverInfo": {"name": "deckcraft", "title": "DeckCraft", "version": env!("CARGO_PKG_VERSION"), "websiteUrl": deckcraft_engine::links::APP_P
+rust  crates/mcp/src/tools.rs:69  ' Needs the open DeckCraft window (AI agents on in ArtCraft Launcher › Settings › AI agents' -> ' Needs the open NERDS Deck window (AI agents on in ArtCraft Launcher › Settings › AI agent'
+rust  crates/mcp/src/tools.rs:103  'Start a new presentation (one title slide). Optional theme: DeckCraft, Harbor, Ember, Mead' -> 'Start a new presentation (one title slide). Optional theme: NERDS Deck, Harbor, Ember, Mea'
+rust  crates/mcp/src/tools.rs:295  'Screenshot of the whole DeckCraft window (UI included).{APP_ONLY}' -> 'Screenshot of the whole NERDS Deck window (UI included).{APP_ONLY}'
+kept  crates/model/src/theme.rs:73  name: "DeckCraft".into(),
+kept  crates/model/src/theme.rs:74  colors: ColorScheme::new("DeckCraft", [Rgba::BLACK; 12]),
+kept  crates/model/src/theme.rs:124  name: "DeckCraft".into(),
+kept  crates/model/src/theme.rs:195  "DeckCraft",
+kept  crates/model/src/theme.rs:197  "DeckCraft",
+kept  crates/pdf/src/lib.rs:171  creator: "DeckCraft".into(),
+kept  crates/pdf/src/lib.rs:172  producer: "DeckCraft".into(),
+kept  crates/pptx/src/lib.rs:64  "DeckCraft"
+rust  crates/ui-egui/build.rs:94  '/// (locale, shared catalog, DeckCraft\'s catalog), one entry per locale; `\\"\\"` for a miss' -> '/// (locale, shared catalog, NERDS Deck\'s catalog), one entry per locale; `\\"\\"` for a mis'
+rust  crates/ui-egui/src/agents.rs:25  'DeckCraft' -> 'NERDS Deck'
+rust  crates/ui-egui/src/app/catalog.rs:63  'About DeckCraft' -> 'About NERDS Deck'
+kept  crates/ui-egui/src/app/files.rs:122  .filter("DeckCraft", &["deckcraft"])
+rust  crates/ui-egui/src/app/files.rs:191  "{name}: DeckCraft can't open this kind of file" -> "{name}: NERDS Deck can't open this kind of file"
+rust  crates/ui-egui/src/app/files.rs:273  "DeckCraft can't export “{format}”" -> "NERDS Deck can't export “{format}”"
+rust  crates/ui-egui/src/app/files.rs:915  "DeckCraft can't save {original} in its file type; choose a name to save a copy as .{ext}" -> "NERDS Deck can't save {original} in its file type; choose a name to save a copy as .{ext}"
+rust  crates/ui-egui/src/app/files.rs:1151  "DeckCraft can't save the file type of {} as a presentation. Choose .{} or use Export to ma" -> "NERDS Deck can't save the file type of {} as a presentation. Choose .{} or use Export to m"
+kept  crates/ui-egui/src/backstage/files.rs:61  theme: themes.into_iter().find(|theme| theme.name == "DeckCraft"),
+rust  crates/ui-egui/src/backstage/files.rs:197  'DeckCraft' -> 'NERDS Deck'
+rust  crates/ui-egui/src/backstage/files.rs:200  'DeckCraft' -> 'NERDS Deck'
+rust  crates/ui-egui/src/backstage/info.rs:25  'DeckCraft Presentation (*.deckcraft)' -> 'NERDS Deck Presentation (*.deckcraft)'
+rust  crates/ui-egui/src/backstage/info.rs:25  "DeckCraft's own format: everything is kept" -> "NERDS Deck's own format: everything is kept"
+rust  crates/ui-egui/src/backstage/info.rs:232  'DeckCraft' -> 'NERDS Deck'
+rust  crates/ui-egui/src/backstage/info.rs:233  'DeckCraft' -> 'NERDS Deck'
+rust  crates/ui-egui/src/backstage/info.rs:237  'The people and models who built DeckCraft.' -> 'The people and models who built NERDS Deck.'
+rust  crates/ui-egui/src/backstage/print.rs:99  'DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.' -> 'NERDS Deck prints through a PDF: it opens in your PDF viewer, where you choose the printer'
+rust  crates/ui-egui/src/backstage/print.rs:101  'DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF view' -> 'NERDS Deck prints through a PDF: it downloads, ready to print from your browser or PDF vie'
+rust  crates/ui-egui/src/dialogs/find.rs:139  "DeckCraft can't find “{text}”." -> "NERDS Deck can't find “{text}”."
+kept  crates/ui-egui/src/dialogs/photo_album.rs:37  const ALBUM_THEMES: &[&str] = &["DeckCraft", "Harbor", "Ember", "Meadow", "Nocturne", "Paper", "Coral Reef", "Slate"];
+kept  crates/ui-egui/src/dialogs/photo_album.rs:45  'DeckCraft'  (nerds.json keep)
+kept  crates/ui-egui/src/dialogs/photo_album.rs:279  Some("DeckCraft".into()),
+rust  crates/ui-egui/src/dialogs/preferences.rs:245  "Agents use DeckCraft without a window. The ArtCraft Launcher's Settings › AI agents switch" -> "Agents use NERDS Deck without a window. The ArtCraft Launcher's Settings › AI agents switc"
+rust  crates/ui-egui/src/dialogs/preferences.rs:665  'DeckCraft test' -> 'NERDS Deck test'
+rust  crates/ui-egui/src/dialogs/updates_ui.rs:14  'DeckCraft Nightly is updated by ArtCraft Launcher' -> 'NERDS Deck Nightly is updated by ArtCraft Launcher'
+rust  crates/ui-egui/src/dialogs/updates_ui.rs:15  'Update DeckCraft using your software manager or run flatpak update outside the sandbox. Fo' -> 'Update NERDS Deck using your software manager or run flatpak update outside the sandbox. F'
+rust  crates/ui-egui/src/flavor.rs:7  'DeckCraft Nightly' -> 'NERDS Deck Nightly'
+rust  crates/ui-egui/src/flavor.rs:7  'DeckCraft' -> 'NERDS Deck'
+rust  crates/ui-egui/src/icons/geometry.rs:185  "DeckCraft icon text omitted: the framework's Inter Regular is missing or invalid" -> "NERDS Deck icon text omitted: the framework's Inter Regular is missing or invalid"
+kept  crates/ui-egui/src/os_window.rs:44  LaunchIdentity::Stable => "DeckCraft",
+rust  crates/ui-egui/src/os_window.rs:45  'DeckCraft Nightly' -> 'NERDS Deck Nightly'
+rust  crates/ui-egui/src/ribbon/title_bar.rs:16  'DeckCraft' -> 'NERDS Deck'
+rust  crates/ui-egui/src/show/presenter.rs:138  'Presenter View — DeckCraft' -> 'Presenter View — NERDS Deck'
+i18n  locales/de/deckcraft.tsv  (9 lines)
+i18n  locales/es/deckcraft.tsv  (5 lines)
+i18n  locales/fr/deckcraft.tsv  (5 lines)
+i18n  locales/ru/deckcraft.tsv  (7 lines)
+win   packaging/windows/deckcraft.wxs  (9 lines)
+win   packaging/windows/install-policy.json  (1 lines)
+win   packaging/windows/nightly-package-tests.ps1  (2 lines)
+win   packaging/windows/nightly.ps1  (2 lines)
+win   packaging/windows/package.ps1  (2 lines)
+mac   packaging/macos/Info.plist.in  (4 lines)
+mac   packaging/macos/dmg/generate.py  (2 lines)
+mac   packaging/macos/package.sh  (11 lines)
