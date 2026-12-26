@@ -1,0 +1,85 @@
+NERDS Deck 0.21.0 for Windows x64 (x86_64-pc-windows-msvc)
+==> cargo build (x86_64-pc-windows-msvc)
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `craft-ui`[0m
+  [1m[96m--> [0mCargo.toml:84:1
+   [1m[96m|[0m
+[1m[96m84[0m [1m[96m|[0m craft-ui = { git = "https://github.com/storytold/craft-libs", rev = "c7f3ca30aba60683533097983e3a3a18eace6348", version = "=0.1.0" }
+   [1m[96m|[0m [1m[93m^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_dependencies` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the workspace dependency `craft-ui`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `proptest`[0m
+  [1m[96m--> [0mCargo.toml:53:1
+   [1m[96m|[0m
+[1m[96m53[0m [1m[96m|[0m proptest = "1"
+   [1m[96m|[0m [1m[93m^^^^^^^^[0m
+   [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `proptest`
+[1m[93mwarning[0m[1m[97m: unused workspace dependency `rayon`[0m
+  [1m[96m--> [0mCargo.toml:54:1
+   [1m[96m|[0m
+[1m[96m54[0m [1m[96m|[0m rayon = "1"
+   [1m[96m|[0m [1m[93m^^^^^[0m
+   [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the workspace dependency `rayon`
+[1m[93mwarning[0m[1m[97m: unused field `rust-version` in `workspace.package`[0m
+  [1m[96m--> [0mCargo.toml:10:1
+   [1m[96m|[0m
+[1m[96m10[0m [1m[96m|[0m rust-version = "1.95"
+   [1m[96m|[0m [1m[93m^^^^^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_package_fields` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the field `workspace.package.rust-version`
+[1m[93mwarning[0m[1m[97m: unused field `repository` in `workspace.package`[0m
+  [1m[96m--> [0mCargo.toml:11:1
+   [1m[96m|[0m
+[1m[96m11[0m [1m[96m|[0m repository = "https://github.com/storytold/deckcraft"
+   [1m[96m|[0m [1m[93m^^^^^^^^^^[0m
+   [1m[96m|[0m
+[1m[96mhelp[0m: consider removing the field `workspace.package.repository`
+[1m[93mwarning[0m: workspace (manifest) generated 5 warnings
+[1m[92m    Updating[0m crates.io index
+[1m[93mwarning[0m: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=07c20531f89717e461c0f387dd1f9649553f9321#07c20531)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=07c20531f89717e461c0f387dd1f9649553f9321#07c20531)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=07c20531f89717e461c0f387dd1f9649553f9321#07c20531)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=07c20531f89717e461c0f387dd1f9649553f9321#07c20531)` was not used in the crate graph
+[1m[96mhelp[0m: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+[1m[92m   Compiling[0m deckcraft-color v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\color)
+[1m[92m   Compiling[0m deckcraft-geom v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\geom)
+[1m[92m   Compiling[0m craft-font-manager v0.1.0 (https://github.com/storytold/craft-libs?rev=c7f3ca30aba60683533097983e3a3a18eace6348#c7f3ca30)
+[1m[92m   Compiling[0m deckcraft-fonts v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\fonts)
+[1m[92m   Compiling[0m deckcraft-media v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\media)
+[1m[92m   Compiling[0m deckcraft-model v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\model)
+[1m[92m   Compiling[0m deckcraft-ui-egui v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\ui-egui)
+[1m[92m   Compiling[0m deckcraft v0.21.0 (D:\a\nerds-deck\nerds-deck\apps\deckcraft)
+[1m[92m   Compiling[0m deckcraft-anim v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\anim)
+[1m[92m   Compiling[0m deckcraft-pptx v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\pptx)
+[1m[92m   Compiling[0m craft v0.1.0 (https://github.com/storytold/craft-libs?rev=c7f3ca30aba60683533097983e3a3a18eace6348#c7f3ca30)
+[1m[92m   Compiling[0m deckcraft-format v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\format)
+[1m[92m   Compiling[0m deckcraft-ppt v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\ppt)
+[1m[92m   Compiling[0m deckcraft-text v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\text)
+[1m[92m   Compiling[0m deckcraft-render v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\render)
+[1m[92m   Compiling[0m deckcraft-pdf v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\pdf)
+[1m[92m   Compiling[0m deckcraft-engine v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\engine)
+[1m[92m   Compiling[0m deckcraft-mcp v0.21.0 (D:\a\nerds-deck\nerds-deck\crates\mcp)
+[1m[92m   Compiling[0m deckcraft-cli v0.21.0 (D:\a\nerds-deck\nerds-deck\apps\deckcraft-cli)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 25m 25s
+ok deckcraft.exe: x64, PE subsystem 2
+ok deckcraft-cli.exe: x64, PE subsystem 3
+ok deckcraft.exe: 1 embedded icon group(s)
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-deck\nerds-deck\target\windows-package\x64\deckcraft.exe, D:\a\nerds-deck\nerds-deck\target\windows-package\x64\deckcraft-cli.exe
+==> WiX UI extension
+==> wix build
+PASS DeckCraft: 24 scope cases, folder preservation, action sequencing and registry contract. No installation performed.
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-deck\nerds-deck\dist\release\deckcraft-0.21.0-windows-x64.msi
+==> deckcraft-cli --version
+deckcraft-cli 0.21.0
+
+[32;1mName                                     [0m[32;1m    Length[0m
+[32;1m----                                     [0m [32;1m   ------[0m
+deckcraft-0.21.0-windows-x64.msi          105852928
+deckcraft-0.21.0-windows-x64-portable.zip 137602531
+
