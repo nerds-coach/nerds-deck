@@ -1,0 +1,9 @@
+total 604220
+-rw-r--r-- 1 runner runner       417 Dec 26 22:52 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 276970925 Dec 26 22:52 deckcraft-0.21.0-macos-universal.dmg
+-rw-r--r-- 1 runner runner 137602531 Dec 26 22:52 deckcraft-0.21.0-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner 105852928 Dec 26 22:52 deckcraft-0.21.0-windows-x64.msi
+-rw-r--r-- 1 runner runner  98284297 Dec 26 22:52 deckcraft-cli-0.21.0-macos-universal.zip
+32411 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-deck/releases/tag/untagged-27331ad1f677418db91a
+https://github.com/nerds-coach/nerds-deck/releases/tag/v0.21.0
